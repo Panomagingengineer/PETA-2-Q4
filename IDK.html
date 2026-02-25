@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JM kitchenette</title>
+<link rel="icon" type="image/x-icon" href="https://scontent.fmnl17-3.fna.fbcdn.net/v/t39.30808-1/240972828_107942634949400_8132815977953313615_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_eui2=AeHqb_jg9lz5LmKniB77tx_YdRCjlExyK_B1EKOUTHIr8M7pS41ZHr2z6f8lj1BDK80Hk7K7VymOxBu_XvjQmiHY&_nc_ohc=E_NiAnwjVx0Q7kNvwEPMp_W&_nc_oc=AdlBV_E2C76v4AOkV6jI_AiJu4t3_oHBqGFKh8oBsd1OtDfSiWJt04FASBLSX7-10O4&_nc_zt=24&_nc_ht=scontent.fmnl17-3.fna&_nc_gid=qbAUk_17e2K6fICORikxlA&oh=00_Afu0ADABJa_c9sfzEx9oiRDWvGAwkWF3b807IcqpQ7HRVA&oe=69A4D098">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#f5f1ea;
+color:#3e2c23;
+line-height:1.6;
+}
+
+header{
+background:#6f4e37;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.tagline{
+font-style:italic;
+margin-top:5px;
+}
+
+nav{
+background:#4b2e2e;
+position:sticky;
+top:0;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+}
+
+nav ul li{
+margin:15px 25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#ffd700;
+}
+
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+.home{
+background:#fff8f0;
+}
+
+.video{
+margin-top:20px;
+}
+
+.video iframe{
+width:80%;
+max-width:600px;
+height:315px;
+}
+
+.about{
+background:#f0e6d6;
+}
+
+.products{
+background:#fff8f0;
+}
+
+.product-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+width:250px;
+padding:15px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.contact{
+background:#f0e6d6;
+}
+
+form{
+display:flex;
+flex-direction:column;
+width:300px;
+margin:20px auto;
+gap:10px;
+}
+
+input, textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+border:none;
+background:#6f4e37;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#4b2e2e;
+}
+
+footer{
+background:#6f4e37;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">JM Kitchenette</div>
+<p class="tagline">Where Every Bite Feels Like Home</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#products">Products</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home" class="home">
+<h2>Welcome to JM Kitchenette</h2>
+<p>Your cozy neighborhood restaurant serving delicious dishes and a wonderful experience.</p>
+
+<div class="video">
+<iframe src="https://www.youtube.com/embed/PLe2Zq7EovWR2n1gvvaDtEUzp25rinXIyS" allowfullscreen></iframe>
+</div>
+
+<p style="margin-top:20px; font-weight:bold;">Taste Comfort in Every Bite.</p>
+</section>
+
+<section id="about" class="about">
+<h2>About Us</h2>
+<p>JM Kitchenette started as a small passion project by food lovers who wanted to create a warm and relaxing place for students and workers.</p>
+
+<h3 style="margin-top:20px;">Our Mission</h3>
+<p>To serve delicious high quality dishes and create a welcoming space for everyone.</p>
+
+<h3 style="margin-top:20px;">Why We Are Unique</h3>
+<p>We use locally sourced ingredients and prepare every meal with care and consistency.</p>
+
+<h3 style="margin-top:20px;">Who We Serve</h3>
+<p>Students, workers, families.</p>
+</section>
+
+<section id="products" class="products">
+<h2>Our Products</h2>
+
+<div class="product-container">
+
+<div class="card">
+<img src="https://scontent.fmnl17-2.fna.fbcdn.net/v/t39.30808-6/571254343_840039931775182_6438415253823036038_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=111&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHD0qrYtSzQdD5Qx3rN6gdlA0aYnylLiYADRpifKUuJgNCjg0_d8AGouh0HQZJvDiyrS2AC94bga_80r2Jsxqt2&_nc_ohc=mGedINuAnkIQ7kNvwEJpY69&_nc_oc=AdmAEszg3QEqd0_1zOmpyE2Hll5Y6b00RfJ9u6je0SYc5HHObYSlFKbU2UDiDpQScI0&_nc_zt=23&_nc_ht=scontent.fmnl17-2.fna&_nc_gid=LDinAlxnSbrAGz2qLuTA7g&oh=00_Afsxp5ULrQ6K3X3ViLFzUdWOWA1yaCKXrqjb8qmUbqf_pw&oe=69A4DB37">
+<h3>Stir Fried Tofu Vegetables</h3>
+<p>Chinese Stir fried tofu with meat and vegetables</p>
+</div>
+
+<div class="card">
+<img src="https://scontent.fmnl17-1.fna.fbcdn.net/v/t39.30808-6/481271284_656678546921949_5372401428500711962_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=100&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEF5p0aP4WKIB4fxjI-Ej2KpQhpKS9V21OlCGkpL1XbUza8seu8DRGP_uxcfLPR2Butvh5u2QNtusz2RODpA5mP&_nc_ohc=qWAGw9VgHXYQ7kNvwFX50n4&_nc_oc=AdlUgo5dF_GA7m75YEVKWaSXbS6EhDny34wI3BkJ0oBsZKcirui4nyxs6e273pTi0KY&_nc_zt=23&_nc_ht=scontent.fmnl17-1.fna&_nc_gid=nBTCIIOkYDjgw3Ivyp0_ag&oh=00_AfspbTG1RdWGkVcDl6EXGDiw7DgkDcB2kjy4pqB76bQMdA&oe=69A4ABDF">
+<h3>Lumpiang Toge</h3>
+<p>Filipino spring roll made with sautéed mung bean sprouts, carrots.</p>
+</div>
+
+<div class="card">
+<img src="https://scontent.fmnl17-4.fna.fbcdn.net/v/t39.30808-6/571260475_840040328441809_3382040016060912349_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=105&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHFLpGyk62nwT90yrhyNYzkjG0EmK2zAPSMbQSYrbMA9PIO19ZuDfFX3FitziZp83f4xxyTWvRtLhZBohFxKA_8&_nc_ohc=_L2kI03CZY4Q7kNvwEXjUWr&_nc_oc=Admn6-kSvGrEOeZ2-mTq374vezA0n96INqGgI7rSSVXBBOWx8umyQ50EZv1N-4R3FhI&_nc_zt=23&_nc_ht=scontent.fmnl17-4.fna&_nc_gid=Pwucm5Tlro7LQeMSsMuOVQ&oh=00_Aful1VMNLxsmoIfjcLMl9rv5ariclvz-tzYmTQ92p7vxeQ&oe=69A4D126">
+<h3>Chicken Stroganoff</h3>
+<p>creamy and savory dish made with tender pieces of chicken cooked in a rich sauce of mushrooms, onions, and sour cream.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+
+<p>Email: jmcristobal.0701@email.com</p>
+<p>Phone: 09161740927</p>
+<p>Business Hours: 8:00 AM – 9:00 PM</p>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<p style="margin-top:15px;">
+Follow us on:
+<a href="https://www.facebook.com/groups/114179640922708">Facebook</a> |
+<a href="#">Instagram</a>
+</p>
+</section>
+
+<footer>
+<p><strong>JM Kitchenette</strong></p>
+<p>Email: brewhaven@email.com</p>
+<p>Julius Miguel Cristobal | Grade 9 Assertiveness</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
